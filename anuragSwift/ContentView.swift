@@ -55,14 +55,22 @@ struct ContentView: View {
             }
             .padding()
         }
-    }
+        
+            }
+        }
+            
+            
+        
+
+      
+
 //    let name:[String]=["Name","Anurag","B.tech","CSE","AI-ML"]
 //    func List(){
 //        ForEach(name, id: \.description) { name in Text(name)
 //        }
 //    }
     
-}
+
 
 #Preview {
     ContentView()
